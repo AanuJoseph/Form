@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body{
+    background: linear-gradient(to bottom right,purple,#a64ca6,cyan);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;   
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    margin: 100px;
+    padding: 3rem;
+    text-align: center;
+    border-radius: 15px;
+}
+h1{
+    color: hsl(240, 80%, 67%);
+    margin-bottom: 20px;
+}
+input{
+    margin-bottom: 10px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background-color: #ccc;
+}
+.check{
+    display: flex;
+    text-align: left;
+    /* align-items: center; */
+    gap: 7px;
+}
+button{
+    padding: 10px;
+    width: 100%;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    margin: 10px 0;
+    background-color: hsl(240, 80%, 67%);
+}
+.links{
+    display: flex;
+    justify-content: space-between;
+}
+a{
+    font-size: 14px;
+    text-decoration: none;
+}
+@media (min-width:768px){
+    .container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    margin: 100px;
+    padding: 3rem;
+    text-align: center;
+    border-radius: 15px;
+    width: 30%;
+    height: 70vh;
+}
+h1{
+    color: hsl(240, 80%, 67%);
+    margin-bottom: 20px;
+    font-size: 35px;
+}
+input{
+    margin-bottom: 10px;
+    padding: 15px 170px;
+    padding-left: 15px;
+    border-radius: 20px;
+    border: none;
+    background-color: #ccc;
+    text-align: left;
+}
+
+.check{
+    display: flex;
+    text-align: left;
+    /* align-items: center; */
+    gap: 7px;
+}
+button{
+    padding: 17px;
+    width: 100%;
+    color: white;
+    border-radius: 20px;
+    border: none;
+    margin: 10px 0;
+    background-color: hsl(240, 80%, 67%);
+    font-size: 16px;
+}
+.links{
+    display: flex;
+    justify-content: space-between;
+}
+a{
+    font-size: 20px;
+    text-decoration: none;
+}
+}
